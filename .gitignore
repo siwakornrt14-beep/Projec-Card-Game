@@ -1,0 +1,29 @@
+# SQLite Database (ข้อมูลบัญชี, เซสชัน, และเด็คในเครื่อง)
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+# Dependencies & Build Output
+node_modules/
+dist/
+dist-ssr/
+*.tsbuildinfo
+.vite/
+
+# Environment & Local Config
+.env
+.env.*
+!.env.example
+*.local
+
+# Logs
+logs/
+*.log
+
+# OS, Editor & Obsidian Workspace State
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.obsidian/workspace.json

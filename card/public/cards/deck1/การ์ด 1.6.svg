@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400">
+  <defs>
+    <linearGradient id="g16" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="400" fill="url(#g16)"/>
+  <circle cx="150" cy="175" r="78" fill="none" stroke="#38bdf8" stroke-width="5" opacity="0.45"/>
+  <path d="M150 95 L210 130 V195 C210 240 150 275 150 275 C150 275 90 240 90 195 V130 Z" fill="#0ea5e9" fill-opacity="0.28" stroke="#7dd3fc" stroke-width="4"/>
+  <text x="150" y="325" text-anchor="middle" fill="#e0f2fe" font-family="sans-serif" font-size="24" font-weight="bold">การ์ด 1.6</text>
+  <text x="150" y="355" text-anchor="middle" fill="#7dd3fc" font-family="sans-serif" font-size="14">UNIT 0/4</text>
+</svg>

@@ -1,0 +1,222 @@
+{
+  "main": {
+    "id": "e8d6ad96bc662002",
+    "type": "split",
+    "children": [
+      {
+        "id": "9abb7e8ed72e09ae",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "886379f605916537",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "คำถาม.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "คำถาม"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "06215e087a4af128",
+    "type": "split",
+    "children": [
+      {
+        "id": "badab1128f7e0123",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "50d1f95e270142bf",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "757d894c95e7f58b",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "c854e25634834562",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "623073debc5c012f",
+    "type": "split",
+    "children": [
+      {
+        "id": "f122c87fe904bb04",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "65361d589a4ec684",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "02_ระบบการดวลคณิตศาสตร์.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "300a088d9eb49bf6",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "02_ระบบการดวลคณิตศาสตร์.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "1c9c365f8edae3d0",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "81eeeddc94e8a466",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "51450a0f63e928ec",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "02_ระบบการดวลคณิตศาสตร์.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "886379f605916537",
+  "lastOpenFiles": [
+    "เด็คที่_3.md",
+    "คำถาม.md",
+    "เด็คที่_2.md",
+    "เด็คที่_1.md",
+    "รูป เด็คที่ 3/การ์ด 3.3.svg",
+    "รูป เด็คที่ 3/การ์ด 3.2.svg",
+    "รูป เด็คที่ 3/การ์ด 3.1.svg",
+    "รูป เด็คที่ 3/H.A.R.M.png",
+    "รูป เด็คที่ 3/Beat.webp",
+    "รูป เด็คที่ 3/Quaver.webp",
+    "รูป เด็คที่ 3/Treble.webp",
+    "รูป เด็คที่ 3/Rest.webp",
+    "รูป เด็คที่ 3/Clef.webp",
+    "รูป เด็คที่ 3/Penny.webp",
+    "รูป เด็คที่ 3",
+    "รูปเด็ค 3",
+    "New folder",
+    "README.md",
+    "01_กติกาหลัก.md",
+    "02_ระบบการดวลคณิตศาสตร์.md",
+    "03_ระบบคีย์เวิร์ด.md",
+    "04_แผนงานพัฒนาเว็บเกม.md",
+    "05_ระบบลากการ์ดและเลือกเป้าหมาย.md",
+    "CHANGELOG.md",
+    "CHAT_SUMMARY.md"
+  ]
+}

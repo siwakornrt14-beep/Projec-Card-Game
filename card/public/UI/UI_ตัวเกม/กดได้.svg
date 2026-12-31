@@ -1,0 +1,31 @@
+<svg width="128" height="128" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+<g transform="matrix(1.0345 0 0 1.0345 -2.207 -2.207)">
+  <defs>
+    <linearGradient id="frameGradScifiBlue01" x1="64" y1="6" x2="64" y2="122" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#17305E"/>
+      <stop offset="1" stop-color="#04081A"/>
+    </linearGradient>
+    <linearGradient id="faceGradScifiBlue01" x1="64" y1="17" x2="64" y2="111" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2E6BE0"/>
+      <stop offset="0.55" stop-color="#164A9C"/>
+      <stop offset="1" stop-color="#0A2E6E"/>
+    </linearGradient>
+    <radialGradient id="topGlowScifiBlue01" cx="0.5" cy="0.5" r="0.5" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#BFF6FF" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#BFF6FF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- 外周ベース -->
+  <circle cx="64" cy="64" r="58" fill="url(#frameGradScifiBlue01)"/>
+
+  <!-- シアンの細いアクセントリング（外周に沿って一本） -->
+  <circle cx="64" cy="64" r="53" fill="none" stroke="#4FE3FF" stroke-width="3" stroke-opacity="0.9"/>
+
+  <!-- ボタン面（青系の単色面） -->
+  <circle cx="64" cy="64" r="47" fill="url(#faceGradScifiBlue01)"/>
+
+  <!-- 上部の控えめな明るい帯（発光アクセント） -->
+  <ellipse cx="64" cy="44" rx="28" ry="13" fill="url(#topGlowScifiBlue01)"/>
+</g>
+</svg>

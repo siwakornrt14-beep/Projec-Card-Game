@@ -1,0 +1,205 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Noto Sans Thai', system-ui, -apple-system, sans-serif;
+    background-color: #07060b;
+    color: #f1f5f9;
+    overflow-x: hidden;
+  }
+
+  .font-display {
+    font-family: 'Cinzel', 'Noto Sans Thai', serif;
+  }
+}
+
+/* กรอบรูปภาพการ์ด (Card Frame Container) - บังคับตาม 04_แผนงานพัฒนาเว็บเกม.md */
+.card-art-container {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* รูปภาพการ์ด — ใช้กับทุกรูป 16:9 */
+.card-art-img.landscape {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+}
+
+.card-art-img.portrait {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 12px rgba(245, 158, 11, 0.35);
+  }
+  50% {
+    box-shadow: 0 0 24px rgba(245, 158, 11, 0.75);
+  }
+}
+
+.ready-glow {
+  animation: pulse-glow 2s infinite ease-in-out;
+}
+
+/* Mana Gauge preview blink */
+@keyframes mana-blink {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.25;
+  }
+}
+
+.mana-seg-blink {
+  animation: mana-blink 0.8s infinite ease-in-out;
+}
+
+.mana-seg-blink-red {
+  animation: mana-blink 0.8s infinite ease-in-out;
+}
+
+/* 9-Slice Pixel UI (UI_ตัวเกม) */
+@layer components {
+  .ui-pixel-panel {
+    position: relative;
+    z-index: 0;
+    border-style: solid;
+    border-color: transparent;
+    border-width: 24px;
+    background-color: rgba(0, 0, 0, 0.78);
+    background-clip: padding-box;
+    padding: 1.25rem;
+  }
+
+  .ui-pixel-panel::before {
+    content: "";
+    position: absolute;
+    inset: -24px;
+    border-style: solid;
+    border-color: transparent;
+    border-width: 24px;
+    border-image-source: url("/UI/UI_ตัวเกม/กลอบ.png");
+    border-image-slice: 28;
+    border-image-width: 24px;
+    border-image-repeat: round;
+    filter: brightness(0);
+    opacity: 0.78;
+    pointer-events: none;
+    image-rendering: pixelated;
+    z-index: -1;
+  }
+
+  .ui-pixel-btn,
+  .ui-pixel-btn-dark {
+    border-style: solid;
+    border-color: transparent;
+    border-width: 10px 16px;
+    border-image-source: url("/UI/UI_ตัวเกม/ปุ่ม.png");
+    border-image-slice: 26 fill;
+    border-image-width: 14px;
+    border-image-repeat: stretch;
+    background-color: transparent;
+    color: #090d16;
+    padding: 0.45rem 0.95rem;
+    image-rendering: pixelated;
+    transition: color 0.12s ease;
+  }
+
+  .ui-pixel-btn:hover:not(:disabled),
+  .ui-pixel-btn-dark:hover:not(:disabled),
+  .ui-pixel-btn-active {
+    border-style: solid;
+    border-color: transparent;
+    border-width: 10px 16px;
+    border-image-source: url("/UI/UI_ตัวเกม/กดได้.png");
+    border-image-slice: 26 fill;
+    border-image-width: 14px;
+    border-image-repeat: stretch;
+    background-color: transparent;
+    color: #ffffff;
+    padding: 0.45rem 0.95rem;
+    image-rendering: pixelated;
+    transition: color 0.12s ease;
+  }
+
+  .ui-pixel-input {
+    border-style: solid;
+    border-color: transparent;
+    border-width: 8px 14px;
+    border-image-source: url("/UI/UI_ตัวเกม/text_box.png");
+    border-image-slice: 26 fill;
+    border-image-width: 14px;
+    border-image-repeat: stretch;
+    background-color: transparent;
+    color: #ffffff;
+    padding: 0.4rem 0.75rem;
+    image-rendering: pixelated;
+  }
+
+  .ui-pixel-deck-stat {
+    position: relative;
+    z-index: 0;
+    border-style: solid;
+    border-color: transparent;
+    border-width: 8px 12px;
+    background-color: transparent;
+    color: #f8fafc;
+    padding: 0.35rem 0.5rem;
+  }
+
+  .ui-pixel-deck-stat::before {
+    content: "";
+    position: absolute;
+    inset: -8px -12px;
+    border-style: solid;
+    border-color: transparent;
+    border-width: 8px 12px;
+    border-image-source: url("/UI/UI_ตัวเกม/ข้อมูลเด็ค.png");
+    border-image-slice: 26 fill;
+    border-image-width: 14px;
+    border-image-repeat: stretch;
+    filter: brightness(0.45);
+    opacity: 0.58;
+    pointer-events: none;
+    image-rendering: pixelated;
+    z-index: -1;
+  }
+
+  .ui-menu-bg {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    overflow: hidden;
+    background-color: #070a10;
+  }
+
+  .ui-menu-bg::before {
+    content: "";
+    position: absolute;
+    inset: -24px;
+    background-image: url("/UI/UI_ตัวเกม/พื้นหลัง.jpg");
+    background-size: cover;
+    background-position: center;
+    filter: blur(8px);
+    transform: scale(1.05);
+  }
+
+  .ui-menu-bg::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.42);
+  }
+}

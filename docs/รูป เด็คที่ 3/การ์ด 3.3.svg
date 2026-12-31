@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400">
+  <defs>
+    <linearGradient id="g33" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4c0519"/>
+      <stop offset="50%" stop-color="#be123c"/>
+      <stop offset="100%" stop-color="#fb923c"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="400" fill="url(#g33)"/>
+  <polygon points="165,90 115,180 155,180 135,255 195,160 155,160" fill="#fef08a" fill-opacity="0.85"/>
+  <text x="150" y="325" text-anchor="middle" fill="#fff1f2" font-family="sans-serif" font-size="24" font-weight="bold">การ์ด 3.3</text>
+  <text x="150" y="355" text-anchor="middle" fill="#fecdd3" font-family="sans-serif" font-size="14">SPELL • 4 MANA (EXTRA BATTLE)</text>
+</svg>
